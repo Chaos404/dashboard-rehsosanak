@@ -197,17 +197,17 @@ h2 {
 </div>
 
 <script>
-const APP_URL =
-"https://script.google.com/macros/s/AKfycbwqPzI4vSE97vR_I9NVNgS2kr7_bt7Jmnq4jvhz09F7hHtbuYSOCkRKedxxqVu-1t0WJw/exec";
+
+const APP_URL = "https://script.google.com/macros/s/AKfycbwqPzI4vSE97vR_I9NVNgS2kr7_bt7Jmnq4jvhz09F7hHtbuYSOCkRKedxxqVu-1t0WJw/exec";
 
 document.getElementById("openLink").href = APP_URL;
 
-setTimeout(() => {
-    document.getElementById("status").innerText =
-    "Membuka dashboard, mohon tunggu...";
+window.addEventListener("load", function () {
+    setTimeout(function () {
+        window.location.replace(APP_URL);
+    }, 1500);
+});
 
-    window.location.replace(APP_URL);
-}, 1500);
 </script>
 
 </body>
